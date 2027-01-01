@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0715">
 
-<title>একটি বিশেষ সারপ্রাইজ ❤️</title>
+<title>আমার প্রিয় বউয়ের জন্য ভালোবাসার সারপ্রাইজ ❤️</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&family=Great+Vibes&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 
@@ -652,12 +652,12 @@ h1{
 <!-- SCREEN 1 : SURPRISE -->
 <section class="screen active" id="screen1">
  <div class="card">
-  <div class="top-label">✦ একটি বিশেষ মুহূর্ত ✦</div>
-  <div class="script">শুধু তোমার জন্য</div>
-  <h1><span class="receiver-name"></span>-এর জন্য একটি সারপ্রাইজ ❤️</h1>
-  <p class="description">তোমার জন্য ছোট্ট একটি উপহার অপেক্ষা করছে। দেখতে চাও কী আছে এর ভেতরে?</p>
+  <div class="top-label">✦ শুধু আমার প্রিয় বউয়ের জন্য ✦</div>
+  <div class="script">তোমাকে অনেক ভালোবাসি</div>
+  <h1>আমার বউ <span class="receiver-name"></span>-এর জন্য একটি সারপ্রাইজ ❤️</h1>
+  <p class="description">তোমার জন্য ছোট্ট একটি উপহার অপেক্ষা করছে। দেখতে চাও কী আছে এর ভেতরে, বউ?</p>
   <div class="image-frame">
-   <img src="./surprise.jpg" class="surprise-image" alt="তোমার জন্য সারপ্রাইজ" onclick="openSurprise()">
+   <img src="./surprise.jpg" class="surprise-image" alt="আমার প্রিয় বউয়ের জন্য সারপ্রাইজ" onclick="openSurprise()">
   </div>
   <div class="image-hint">✨ ছবিটিতে ক্লিক করো ✨</div>
   <div class="footer">ভালোবাসা দিয়ে তৈরি ❤️</div>
@@ -670,7 +670,7 @@ h1{
   <div class="top-label">✦ একটি ছোট্ট প্রশ্ন ✦</div>
   <span class="emoji">🥺💗</span>
   <h1><span class="receiver-name"></span>, আমি কি তোমার মুখে একটুখানি হাসি ফোটাতে পারি? ❤️</h1>
-  <p class="description">নতুন বছরের শুরুতে তোমাকে একটা ছোট্ট প্রশ্ন করতে চাই। উত্তর দেবে তো?</p>
+  <p class="description">নতুন বছরের শুরুতে তোমাকে একটা ছোট্ট প্রশ্ন করতে চাই। উত্তর দেবে তো, বউ?</p>
   <div class="button-row" id="buttonRow">
    <button class="btn primary" type="button" onclick="acceptSurprise()">হ্যাঁ ❤️</button>
    <button class="btn secondary" id="noBtn" type="button">না 🙈</button>
@@ -687,7 +687,7 @@ h1{
   <h1><span class="receiver-name"></span>, তোমাকে জানাই শুভ নববর্ষ</h1>
   <div class="year">2027</div>
   <p class="description">নতুন বছর তোমার জীবনে নিয়ে আসুক নতুন স্বপ্ন, নতুন আশা এবং অফুরন্ত আনন্দ। প্রতিটি দিন হোক সুন্দর! ❤️</p>
-  <div class="script">শুধু তোমার জন্য</div>
+  <div class="script">তোমাকে অনেক ভালোবাসি</div>
   <p class="description">এবার তোমার জন্য তৈরি করা বিশেষ শুভেচ্ছাটি দেখো।</p>
   <button class="btn primary" type="button" onclick="showWish()">তোমার শুভেচ্ছাটি দেখো 💌</button>
   <div class="footer">স্বাগতম ২০২৭ ✨</div>
@@ -708,7 +708,7 @@ h1{
 
    <div class="wish-actions">
     <button class="btn primary" type="button" onclick="openBookModal()">
-     স্মৃতির বই দেখুন 📖
+     আমাদের স্মৃতির বই দেখুন 📖
     </button>
    </div>
   </div>
@@ -937,7 +937,7 @@ noBtn.addEventListener("pointerenter", moveNoButton);
 noBtn.addEventListener("pointerdown", moveNoButton);
 noBtn.addEventListener("touchstart", moveNoButton, { passive:false });
 
-// WISH
+// PERSONAL EMOTIONAL WISH (ORIGINAL TEXT KEPT + WIFE LOVE ADDITION + BOOK CTA)
 function showWish(){
  const name = getReceiverName();
  const wishBox = document.getElementById("wishBox");
@@ -973,7 +973,9 @@ ${name}, নিজের যত্ন নিও, ভালো থেকো, হ�
 
 ❤️ শুভ নববর্ষ ২০২৭, ${name} ❤️
 
-তোমার জন্য রইল এক আকাশভরা ভালোবাসা, মায়া এবং অফুরন্ত শুভকামনা।`;
+তোমার জন্য রইল এক আকাশভরা ভালোবাসা, মায়া এবং অফুরন্ত শুভকামনা।
+
+— আর হ্যাঁ, আমার বউ ${name}, তোমাকে অনেক অনেক ভালোবাসি! আমাদের একসাথে কাটানো সুন্দর মুহূর্তগুলো নিচে “আমাদের স্মৃতির বই”-এ সাজিয়ে রেখেছি।`;
 
  wishBox.style.display = "block";
  preloadAllBookImages();
@@ -1041,7 +1043,6 @@ function preloadSingleImage(url){
 
 function preloadAllBookImages(){
  if(!bookPages.length) loadBookPages();
- // প্রথম ৩টা ছবি একসাথে উচ্চ অগ্রাধিকারে, বাকিগুলো ধাপে ধাপে ব্যাকগ্রাউন্ডে
  const firstBatch = bookPages.slice(0, 3);
  firstBatch.forEach(p=>preloadSingleImage(p.src));
 
@@ -1117,7 +1118,6 @@ function renderBookPages(){
 
  document.getElementById("bookCounter").textContent = `${currentPage + 1} / ${total}`;
 
- // পাশের পাতাগুলো আগে থেকে ক্যাশে নিশ্চিত করুন
  const nextItem = bookPages[(currentPage + 1) % total];
  if(nextItem) preloadSingleImage(nextItem.src);
 }
@@ -1208,7 +1208,6 @@ if(bookViewport){
  }, { passive:true });
 }
 
-// পেজ অন করার সাথে সাথেই ছবিগুলো লোড শুরু
 loadBookPages();
 window.addEventListener("DOMContentLoaded", ()=>preloadAllBookImages());
 window.addEventListener("load", ()=>preloadAllBookImages());
